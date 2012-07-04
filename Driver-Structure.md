@@ -1,5 +1,9 @@
 * /usr/lib/libGLESv2.so - entrypoint
-* /usr/lib/libcgdrv.so - compiler
+* /usr/lib/libcgdrv.so - compiler. driver loads these symbols:
+ * CgDrv_Create
+ * CgDrv_Compile
+ * CgDrv_CleanUp
+ * CgDrv_Delete
 * /usr/lib/libnvrm.so - ???
 * /usr/lib/libnvrm_graphics.so - ???
 * /usr/lib/libnvos.so - ???
