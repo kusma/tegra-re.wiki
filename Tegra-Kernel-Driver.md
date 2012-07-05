@@ -2,8 +2,8 @@ Basic overview of the Tegra Kernel Driver:
 
 # nodes:
 1. /dev/nvmap - memory management. ioctls:
- * NVMAP_IOC_CLAIM
  * NVMAP_IOC_CREATE
+ * NVMAP_IOC_CLAIM
  * NVMAP_IOC_FROM_ID
  * NVMAP_IOC_ALLOC
  * NVMAP_IOC_FREE
