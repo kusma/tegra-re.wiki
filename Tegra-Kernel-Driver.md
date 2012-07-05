@@ -10,3 +10,4 @@ Basic overview of the Tegra Kernel Driver:
 7. /dev/nvhost-vi
 8. /dev/nvhost-mpe
 9. /dev/nvhost-dsi
+10. /dev/tegra_sema
