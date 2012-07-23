@@ -39,7 +39,7 @@ binary format:
 
     offset  0: 'AR20-BIN'   - signature
     offset  8: 01 00 00 00  - unknown
-    offset 12: 01 00 00 00  - unknown
+    offset 12: 01 00 00 00  - instruction count?
     offset 16: program (?)
 
 example "gl_FragColor = vec4(1.0, 0.0, 1.0, 0.5)":
