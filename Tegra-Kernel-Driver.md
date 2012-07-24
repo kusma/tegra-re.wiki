@@ -28,3 +28,5 @@ Taken from ["video: tegra: add GPU memory management driver (nvmap)"](http://nv-
 * NVMAP_IOC_UNPIN_MULT = 0x40184e0b
 * NVMAP_IOC_CACHE = 0x40184e0c
 * NVMAP_IOC_GET_ID = 0xc0084e0d
+
+["video: tegra: host1x driver"](http://nv-tegra.nvidia.com/gitweb/?p=linux-2.6.git;a=commit;h=e5bc8c86174f909e5323167bbe9605c667d31b1a)
