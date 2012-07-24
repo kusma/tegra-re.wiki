@@ -37,6 +37,13 @@ unknown:
 
 binary format:
 
+    struct AR20_binary {
+    	char signature[8] = {'A', 'R', '2', '0', '-', 'B', 'I', 'N'};
+    	uint32_t unknown08;
+    	uint32_t instruction_count; /* not sure about this */
+    	char binary[1];
+    }
+
     offset  0: 'AR20-BIN'   - signature
     offset  8: 01 00 00 00  - unknown
     offset 12: 01 00 00 00  - instruction count?
