@@ -30,4 +30,4 @@
 
 It's the viewport-command: Parameter format:
 
-    WW WW XX XX HH HH YY YY
+    ww WW xx XX hh HH yy YY
