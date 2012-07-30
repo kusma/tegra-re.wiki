@@ -26,4 +26,8 @@
     00003BC0 30 00 00 00 00 0E 00 4A 00 01 08 4A 01 00 00 20        |0......J...J... |
     00003BD0 16 02 00 00                                            |................|
 
-3AB0->3AB8 ("80 00 00 00 80 00 00 00") seems to be the framebuffer width and height. Is it part of the viewport-command, perhaps?
+3AB0->3AB8 ("80 00 00 00 80 00 00 00") seems to be the framebuffer width and height.
+
+It's the viewport-command: Parameter format:
+
+    WW WW XX XX HH HH YY YY
