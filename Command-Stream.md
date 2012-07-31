@@ -28,11 +28,7 @@
 
 3AB0->3AB8 ("80 00 00 00 80 00 00 00") seems to be the framebuffer width and height.
 
-It's the viewport-command: Parameter format:
-
-glViewport(0x11, 0x22, 0x33, 0x44) generates:
-
-    13500002 X1x10044 Y1y10066
+It's the viewport-command.
 
 glViewport(0x1, 0x2, 0x10, 0x20) generates:
 
