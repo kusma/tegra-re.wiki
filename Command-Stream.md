@@ -30,7 +30,17 @@
 
 It's the viewport-command: Parameter format:
 
-    ww WW xx XX hh HH yy YY
+glViewport(0x11, 0x22, 0x33, 0x44) generates:
+
+    13500002 X1x10044 Y1y10066
+
+glViewport(0x1, 0x2, 0x10, 0x20) generates:
+
+    13500002 00010011 00020022
+
+So, it seems the format is:
+
+    LLLLRRRR BBBBTTTT
 
 Another dump:
 
