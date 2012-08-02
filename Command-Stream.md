@@ -28,9 +28,9 @@
 
 3AB0->3AB8 ("80 00 00 00 80 00 00 00") seems to be the framebuffer width and height.
 
-It's the viewport-command.
+It's the scissor-command.
 
-glViewport(0x1, 0x2, 0x10, 0x20) generates:
+glScissor(0x1, 0x2, 0x10, 0x20) generates (with GL_SCISSOR_TEST enabled):
 
     13500002 00010011 00020022
 
