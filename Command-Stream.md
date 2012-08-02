@@ -65,3 +65,8 @@ Note:
     00003C38 00 00 00 3F 00 00 00 00 00 00 00 00 00 00 00 00        |...?............|
     0.5 in float -----^
     (this is a uniform)
+
+It's the uniform upload command. Format:
+
+    2208NNNN <N*FLOAT32>
+
