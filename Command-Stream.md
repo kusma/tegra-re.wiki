@@ -66,7 +66,7 @@ Note:
     0.5 in float -----^
     (this is a uniform)
 
-It's the uniform upload command. Format:
+It's the vertex-uniform upload command. Format:
 
     2208NNNN <N*FLOAT32>
 
