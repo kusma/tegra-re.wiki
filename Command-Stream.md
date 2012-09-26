@@ -1,3 +1,95 @@
+# CDMA / FIFO Commands:
+
+CDMA commands are split into 32-bit words, the first of which contains the opcode as it's most significant nibble (in little endian), and other opcode-specific parameters in the less significant nibbles. After that word, a series of payload words might follow, depending on the opcode-parameters.
+
+format:
+
+    0oooxxxx xxxxxxxx xxxxxxxx xxxxxxxx
+    o - opcode
+    x - opcode specific
+
+## opcodes
+
+### setclass
+
+format:
+
+    0000oooo oooooooo iiiiiiii iimmmmmm
+    o - offset
+    i - class id
+    m - mask
+
+payload words: none
+
+It's not entirely clear what this command does, but it seems to be related to the syncpt-stuff.
+
+### incr:
+
+format:
+
+    0001oooo oooooooo cccccccc cccccccc
+    o - offset
+    c - count
+
+payload words: 'count'
+
+writes 'count' payload values to register 'offset' + n (where n is the payload index)
+
+pseudocode: `for (int n = 0; n < count; ++n) registers[offset + n] = *payload++;`
+
+### nonincr:
+
+format:
+
+    0002oooo oooooooo cccccccc cccccccc
+    o - offset
+    c - count
+
+payload words: 'count'
+
+rewrites register at 'offset' with 'count' payload values
+
+pseudocode: `for (int n = 0; n < count; ++n) registers[offset] = *payload++;`
+
+### mask:
+
+format:
+
+    0003oooo oooooooo mmmmmmmm mmmmmmmm
+    o - offset
+    m - mask
+
+payload words: number of high bits in 'mask'.
+
+writes a payload value to register 'offset' + n for every value where bit #n is set in 'mask'.
+
+pseudocode: `for (int n = 0; n < count; ++n) if (mask & (1 << n)) registers[offset + n] = *payload++;`
+
+### imm
+
+format:
+
+    0004oooo oooooooo vvvvvvvv vvvvvvvv
+    o - offset
+    v - value
+
+payload words: none
+
+writes 'value' to register 'offset'
+
+pseudocode: `registers[offset] = value`
+
+### other
+
+There are more, but they seem to be unused by the user-mode drivers. Opcode 5 is 'restart', and opcode '6' is 'gather'.
+
+It's not entirely clear what 'restart' does, but 'gather' seems to gather the command-stream from different memory addresses. In other words, it's somewhat similar to a 'call' command.
+
+Encoders for these commands can be found [here](http://nv-tegra.nvidia.com/gitweb/?p=linux-2.6.git;a=blob;f=drivers/video/tegra/host/nvhost_hardware.h;h=f69f467dd64e3ca2058fb2ab36efff1234b8f4eb;hb=e5bc8c86174f909e5323167bbe9605c667d31b1a#l182).
+
+
+## old information
+
     handle ec7797e0
     00003A40 02 00 04 14 00 00 00 00 FF FF 0F 00 09 00 54 33        |..............T3|
     00003A50 F0 FF FF 3E F0 FF FF 3E 35 00 40 47 79 07 26 4E        |...>...>5.@Gy.&N|
