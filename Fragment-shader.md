@@ -35,6 +35,12 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 |          1 | negate input                                        |
 |          2 | take absolute value of input                        |
 |          3 | read fixed10                                        |
-|          4 | ???                                                 |
+|          4 | ??? (index == 31: differentiates between 0 and 1)   |
 |      5..10 | register index                                      |
 |         11 | read constant register                              |
+
+Register index 63 is special (when not accessing constant registers). It returns 0.0 if bit 4 is 0, and 1.0 if it's 1. The multiply by two and negate operators works when it returns 1.0, otherwise unknown.
+
+### extended operands
+
+if extended operands are enabled (ALU bit 12), then the following indices are special
