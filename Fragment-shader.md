@@ -26,3 +26,15 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 |     50 | ??? (seen when doing "var + float(gl_FrontFacing)") |
 | 51..62 | rB  (operand)                                       |
 |     63 | ???                                                 |
+
+### ALU operands
+
+| Bit offset | Meaning                                             |
+|-----------:|:----------------------------------------------------|
+|          0 | multiply input by two                               |
+|          1 | negate input                                        |
+|          2 | take absolute value of input                        |
+|          3 | read fixed10                                        |
+|          4 | ???                                                 |
+|      5..10 | register index                                      |
+|         11 | read constant register                              |
