@@ -43,4 +43,10 @@ Register index 63 is special (when not accessing constant registers). It returns
 
 ### extended operands
 
-if extended operands are enabled (ALU bit 12), then the following indices are special
+If extended operands are enabled (ALU bit 12), then the following indices are special:
+
+| decimal | Binary | Meaning                   | fixed10 |
+|--------:|:------:|:--------------------------|:--------|
+|      16 | 010000 | fragment x-position       | 0       |
+|      18 | 010010 | fragment y-position       | 0       |
+|      22 | 010110 | polygon face (back/front) | 1       |
