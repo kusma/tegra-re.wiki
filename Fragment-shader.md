@@ -4,3 +4,20 @@ The fragment shader seems to be split in several instruction streams:
 * TEX (texture lookup) (?)
 
 It seems the LUT unit can only get inputs from the ALU pipeline directly, and that the ALU pipe is the only one able to write outputs.
+
+### ALU instruction word
+
+|   Bits | Meaning                                             |
+|-------:|:----------------------------------------------------|
+|  0..11 | rA  (operand)                                       |
+|     12 | Enable extended operands                            |
+| 13..29 | rD  (destination)                                   |
+| 30..31 | Opcode                                              |
+| 32..33 | ???                                                 |
+|     34 | ??? (seen when doing "rA * rB + rC * rC" etc)       |
+| 35..36 | ???                                                 |
+|     37 | ??? (seen when doing "rA * rB + rC * rC")           |
+| 38..49 | rC  (operand)                                       |
+|     50 | ??? (seen when doing "var + float(gl_FrontFacing)") |
+| 51..62 | rB  (operand)                                       |
+|     63 | ???                                                 |
