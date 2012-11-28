@@ -12,7 +12,7 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 |  0..11 | rA  (operand)                                       |
 |     12 | Enable extended operands                            |
 |     13 | ??? (indicates fixed10-write)                       |
-| 14..19 | rD  (destination)                                   |
+| 14..19 | destination register index                          |
 | 20..23 | ???                                                 |
 |     24 | saturate result                                     |
 |     25 | multiply result by 2                                |
