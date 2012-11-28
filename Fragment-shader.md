@@ -11,7 +11,12 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 |-------:|:----------------------------------------------------|
 |  0..11 | rA  (operand)                                       |
 |     12 | Enable extended operands                            |
-| 13..29 | rD  (destination)                                   |
+|     13 | ??? (indicates fixed10-write)                       |
+| 14..19 | rD  (destination)                                   |
+| 20..23 | ???                                                 |
+|     24 | saturate result                                     |
+|     25 | multiply result by 2                                |
+| 26..29 | ???                                                 |
 | 30..31 | Opcode                                              |
 | 32..33 | ???                                                 |
 |     34 | ??? (seen when doing "rA * rB + rC * rC" etc)       |
