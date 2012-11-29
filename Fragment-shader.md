@@ -27,7 +27,7 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 | 51..62 | rB  (operand)                                       |
 |     63 | ???                                                 |
 
-### opcodes
+### ALU opcodes
 | opcode | Mnemonic | Meaning                   | pseudo-code               |
 |-------:|:--------:|:--------------------------|:--------------------------|
 |      0 |    FMA   | Fused Multiply-Add        | rD = rA + rB * rC         |
