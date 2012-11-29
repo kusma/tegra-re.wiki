@@ -27,6 +27,14 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 | 51..62 | rB  (operand)                                       |
 |     63 | ???                                                 |
 
+### opcodes
+| opcode | Mnemonic | Meaning                   | pseudo-code               |
+|-------:|:--------:|:--------------------------|:--------------------------|
+|      0 |    FMA   | Fused Multiply-Add        | rD = rA + rB * rC         |
+|      1 |    MIN   | Minimum                   | rD = min(rA, rB) (?)      |
+|      2 |    MAX   | Maximum                   | rD = max(rA, rB) (?)      |
+|      3 |   CSEL   | Conditional select        | rD = rA > 0 ? rB : rC (?) |
+
 ### ALU operands
 
 | Bit offset | Meaning                                             |
