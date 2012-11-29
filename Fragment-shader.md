@@ -39,7 +39,8 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 |      5..10 | register index                                      |
 |         11 | read constant register                              |
 
-Register index 63 is special (when not accessing constant registers). It returns 0.0 if bit 4 is 0, and 1.0 if it's 1. The multiply by two and negate operators works when it returns 1.0, otherwise unknown.
+Register index 60-63 are special (when not accessing constant registers). If 63, it returns 0.0 if bit 4 is 0, and 1.0 if it's 1. The multiply by two and negate operators works when it returns 1.0, otherwise unknown.
+Register index 60-62 means embedded constants.
 
 ### extended operands
 
