@@ -13,8 +13,8 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 |     12 | Enable extended operands                            |
 |     13 | ??? (indicates fixed10-write)                       |
 | 14..19 | destination register index                          |
-| 20..23 | ???                                                 |
-|     24 | saturate result                                     |
+| 20..23 | ??? (seen with discard, indicates condition code?)  |
+|     24 | saturate result (and MSB of condition code?)        |
 | 25..26 | scale result                                        |
 | 27..29 | ???                                                 |
 | 30..31 | Opcode                                              |
@@ -26,6 +26,13 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 |     50 | ??? (seen when doing "var + float(gl_FrontFacing)") |
 | 51..62 | rB  (operand)                                       |
 |     63 | ???                                                 |
+
+### destination register index
+
+| decimal | Binary | Meaning                       | fixed10 |
+|--------:|:------:|:------------------------------|:--------|
+|      49 | 110001 | unconditionally kill fragment | 0       |
+|      51 | 110011 |   conditionally kill fragment | 0       |
 
 ### ALU scale result
 
