@@ -15,8 +15,8 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 | 14..19 | destination register index                          |
 | 20..23 | ???                                                 |
 |     24 | saturate result                                     |
-|     25 | multiply result by 2                                |
-| 26..29 | ???                                                 |
+| 25..26 | scale result                                        |
+| 27..29 | ???                                                 |
 | 30..31 | Opcode                                              |
 | 32..33 | ???                                                 |
 |     34 | ??? (seen when doing "rA * rB + rC * rC" etc)       |
@@ -27,7 +27,17 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 | 51..62 | rB  (operand)                                       |
 |     63 | ???                                                 |
 
+### ALU scale result
+
+| vale | Scale result by |
+|-----:|:----------------|
+|    0 | 1.0             |
+|    1 | 2.0             |
+|    2 | 4.0             |
+|    3 | 0.5             |
+
 ### ALU opcodes
+
 | opcode | Mnemonic | Meaning                   | pseudo-code               |
 |-------:|:--------:|:--------------------------|:--------------------------|
 |      0 |    FMA   | Fused Multiply-Add        | rD = rA + rB * rC         |
