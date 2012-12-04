@@ -1,17 +1,15 @@
-The vertex shader seems to be a VLIW (4x32 bit = 128bit) architecture.
+The vertex shader seems to be a VLIW (128bit) architecture.
 
-Instruction word #3
-
-|   Bits | Meaning          |
-|-------:|:-----------------|
-| 14..15 | rB.w swizzle (?) |
-| 16..17 | rB.z swizzle (?) |
-| 18..19 | rB.y swizzle (?) |
-| 20..21 | rB.x swizzle (?) |
-|     22 | negate modifier  |
-
-Instruction word #4
-
-|   Bits | Meaning          |
-|-------:|:-----------------|
-| 12..16 | rD write-mask    |
+|   Bits | Meaning       |
+|-------:|:--------------|
+| 12..16 | rD write-mask |
+| 46..47 | rB.w swizzle  |
+| 48..49 | rB.z swizzle  |
+| 50..51 | rB.y swizzle  |
+| 52..53 | rB.x swizzle  |
+|     54 | rB negate     |
+| 63..64 | rA.w swizzle  |
+| 65..66 | rA.z swizzle  |
+| 67..68 | rA.y swizzle  |
+| 69..70 | rA.x swizzle  |
+| 69..71 | rA negate     |
