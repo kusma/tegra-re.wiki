@@ -9,3 +9,9 @@ Instruction word #3
 | 18..19 | rB.y swizzle (?) |
 | 20..21 | rB.x swizzle (?) |
 |     22 | negate modifier  |
+
+Instruction word #4
+
+|   Bits | Meaning          |
+|-------:|:-----------------|
+| 12..16 | rD write-mask    |
