@@ -8,3 +8,4 @@ Instruction word #3
 | 16..17 | rB.z swizzle (?) |
 | 18..19 | rB.y swizzle (?) |
 | 20..21 | rB.x swizzle (?) |
+|     22 | negate modifier  |
