@@ -3,6 +3,7 @@ The vertex shader seems to be a VLIW (128bit) architecture.
 |   Bits | Meaning       |
 |-------:|:--------------|
 | 12..16 | rD write-mask |
+| 28..31 | opcode (?)    |
 | 46..47 | rB.w swizzle  |
 | 48..49 | rB.z swizzle  |
 | 50..51 | rB.y swizzle  |
