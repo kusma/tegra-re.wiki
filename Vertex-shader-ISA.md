@@ -13,4 +13,4 @@ The vertex shader seems to be a VLIW (128bit) architecture.
 | 65..66 | rA.z swizzle  |
 | 67..68 | rA.y swizzle  |
 | 69..70 | rA.x swizzle  |
-| 69..71 | rA negate     |
+|     71 | rA negate     |
