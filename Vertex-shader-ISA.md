@@ -1,4 +1,4 @@
-The vertex shader seems to be a VLIW (128bit) architecture.
+The vertex shader seems to be a 128bit vec4 architecture.
 
 |    Bits | Meaning       |
 |--------:|:--------------|
