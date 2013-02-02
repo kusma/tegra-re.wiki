@@ -26,6 +26,8 @@ It seems the LUT unit can only get inputs from the ALU pipeline directly, and th
 |     50 | ??? (seen when doing "var + float(gl_FrontFacing)") |
 | 51..62 | rB  (operand)                                       |
 |     63 | ???                                                 |
+ 
+The destination register index is dividable by two (bit 14 is cleared) for normal fp20 writes.
 
 ### destination register index
 
