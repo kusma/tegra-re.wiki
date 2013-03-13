@@ -5,3 +5,4 @@
 * [OpenGL ES 2.0 Development for the Tegra Platform](https://developer.nvidia.com/sites/default/files/akamai/mobile/files/tegra_gles2_development.pdf)
 * [nvmap](http://nv-tegra.nvidia.com/gitweb/?p=linux-2.6.git;a=commit;h=c4462d163bd4bec7c70478efd8b925ad75bc6834)
 * [host1x](http://nv-tegra.nvidia.com/gitweb/?p=linux-2.6.git;a=commit;h=e5bc8c86174f909e5323167bbe9605c667d31b1a)
+* [host1x hardware description](http://http.download.nvidia.com/tegra-public-appnotes/host1x.html)
