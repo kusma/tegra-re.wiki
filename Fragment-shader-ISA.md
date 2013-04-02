@@ -47,12 +47,12 @@ The destination register index is dividable by two (bit 14 is cleared) for norma
 
 ### ALU opcodes
 
-| opcode | Mnemonic | Meaning                   | pseudo-code               |
-|-------:|:--------:|:--------------------------|:--------------------------|
-|      0 |    FMA   | Fused Multiply-Add        | rD = rA + rB * rC         |
-|      1 |    MIN   | Minimum                   | rD = min(rA, rB) (?)      |
-|      2 |    MAX   | Maximum                   | rD = max(rA, rB) (?)      |
-|      3 |   CSEL   | Conditional select        | rD = rA > 0 ? rB : rC (?) |
+| opcode | Mnemonic | Meaning            | pseudo-code               |
+|-------:|:--------:|:-------------------|:--------------------------|
+|      0 |    MAD   | Multiply-Add       | rD = rA + rB * rC         |
+|      1 |    MIN   | Minimum            | rD = min(rA, rB) (?)      |
+|      2 |    MAX   | Maximum            | rD = max(rA, rB) (?)      |
+|      3 |   CSEL   | Conditional select | rD = rA > 0 ? rB : rC (?) |
 
 ### ALU operands
 
