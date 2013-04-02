@@ -1,5 +1,5 @@
 The fragment shader seems to be split in several instruction streams:
-* ALU (basic arithmetic)
+* ALU (arithmetic logic unit)
 * SFU (special function unit - rcp, sqrt, log, exp, sin, cos etc)
 * TEX (texture lookup)
 
