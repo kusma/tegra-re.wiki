@@ -6,3 +6,4 @@
 * [nvmap](http://nv-tegra.nvidia.com/gitweb/?p=linux-2.6.git;a=commit;h=c4462d163bd4bec7c70478efd8b925ad75bc6834)
 * [host1x](http://nv-tegra.nvidia.com/gitweb/?p=linux-2.6.git;a=commit;h=e5bc8c86174f909e5323167bbe9605c667d31b1a)
 * [host1x hardware description](http://http.download.nvidia.com/tegra-public-appnotes/host1x.html)
+* [code using binary shaders on Tegra](https://bitbucket.org/itsnotabigtruck/love-openzdk/src/2cffcbabc58ef58f491e5072bf2e184ea4fbc7a4/src/modules/graphics/opengl2/Shader.cpp)
