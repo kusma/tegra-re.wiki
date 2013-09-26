@@ -12,3 +12,10 @@ ctxsave_regs_3d_perset:
 * HWCTX_REGINFO(0x413,    1, DIRECT)
 * HWCTX_REGINFO(0x90b,    1, DIRECT)
 * HWCTX_REGINFO(0xe41,    1, DIRECT)
+
+---
+
+  0x88bf -- GL_TIME_ELAPSED_EXT                    <- reintroduced by GL_NV_timer_query
+  0x8914 -- GL_SAMPLES_PASSED_NV                   <- reintroduced by GL_NV_occlusion_query_samples
+  0x8c2f -- GL_ANY_SAMPLES_PASSED_EXT
+  0x8d6a -- GL_ANY_SAMPLES_PASSED_CONSERVATIVE_EXT
