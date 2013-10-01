@@ -15,7 +15,8 @@ ctxsave_regs_3d_perset:
 
 ---
 
-  0x88bf -- GL_TIME_ELAPSED_EXT                    <- reintroduced by GL_NV_timer_query
-  0x8914 -- GL_SAMPLES_PASSED_NV                   <- reintroduced by GL_NV_occlusion_query_samples
-  0x8c2f -- GL_ANY_SAMPLES_PASSED_EXT
-  0x8d6a -- GL_ANY_SAMPLES_PASSED_CONSERVATIVE_EXT
+Queries supported on Tegra3:
+* 0x88bf -- GL_TIME_ELAPSED_EXT (introduced by GL_NV_timer_query)
+* 0x8914 -- GL_SAMPLES_PASSED_NV (introduced by GL_NV_occlusion_query_samples)
+* 0x8c2f -- GL_ANY_SAMPLES_PASSED_EXT (introduced by EXT_occlusion_query_boolean)
+* 0x8d6a -- GL_ANY_SAMPLES_PASSED_CONSERVATIVE_EXT (introduced by EXT_occlusion_query_boolean)
