@@ -143,5 +143,5 @@ example6 "gl_FragColor = vec4(cos(gl_FragCoord.xy), 1.0, 0.5)":
     00072F1C 00 00 00 00 00 00 00 00 05 00 01 29 00 00 00 00        |...........)....|
     00072F2C 00 00 00 00 00 00 00 00 00 00 00 00 05 00 02 00        |................|
 
-There's some pragmas to enable blending:
-`#pragma profilepragma blendoperation( gl_FragColor, GL_FUNC_ADD, GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA, GL_FUNC_ADD, GL_ONE, GL_ONE)`
+There's some pragmas to enable blending etc:
+`#pragma profilepragma blendoperation( gl_FragColor, GL_FUNC_ADD, GL_SRC_ALPHA, GL_ONE_MINUS_SRC_ALPHA, GL_FUNC_ADD, GL_ONE, GL_ONE)`, `#pragma profilepragma depthmask(false)`, `#pragma profilepragma stencilmask(false)` and `#pragma profilepragma coveragemask(dont_care)`
