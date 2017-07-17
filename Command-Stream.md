@@ -161,6 +161,3 @@ Note:
 It's the vertex-uniform upload command. Format:
 
     2208NNNN <N*FLOAT32>
-
-[opcodes](http://nv-tegra.nvidia.com/gitweb/?p=linux-2.6.git;a=blob;f=drivers/video/tegra/host/nvhost_hardware.h;h=f69f467dd64e3ca2058fb2ab36efff1234b8f4eb;hb=e5bc8c86174f909e5323167bbe9605c667d31b1a#l182)
-[registers?](http://nv-tegra.nvidia.com/gitweb/?p=linux-2.6.git;a=blob;f=drivers/video/tegra/host/3d_common.h;hb=3a68384b995b98781ef7f743b2b1bd98186aa6f0)
