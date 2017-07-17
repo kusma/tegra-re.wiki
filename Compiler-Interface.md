@@ -1,4 +1,4 @@
-The shader-compiler is located in a separate shared object, `/usr/lib/libcgdrv.s`
+The shader-compiler is located in a separate shared object, `/usr/lib/libcgdrv.so`
 
 parially understood:
 
